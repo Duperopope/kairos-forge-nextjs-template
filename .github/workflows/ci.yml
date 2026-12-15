@@ -28,3 +28,14 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Test keyboard navigation and accessibility
+        run: |
+          node node_modules/next/dist/bin/next start -H 127.0.0.1 -p 3198 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 8 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:3198/ -o /dev/null
+          npm run test:browser

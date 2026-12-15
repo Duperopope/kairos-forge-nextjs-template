@@ -2,25 +2,24 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Case Studies",
-  description:
-    "A placeholder page for verified project case studies.",
+  description: "An outline for documenting a project, from the original brief to a measured outcome.",
 };
 
 export default function CaseStudiesPage() {
   return (
-    <div className="max-w-4xl mx-auto px-6 py-12">
-      <h1 className="text-4xl font-bold mb-8">Case Studies</h1>
-
-      <p className="text-lg text-muted-foreground mb-12">
-        This template contains no completed client case studies. Add your own work, with permission to share any client information.
+    <div>
+      <h1 className="mb-8">A case study outline</h1>
+      <p className="text-lg text-muted-foreground mb-10">
+        Use this example structure to document a project you have permission to share.
       </p>
-
-      <section className="border p-6 rounded-lg">
-        <h2 className="text-xl font-semibold mb-2">Add a verified project</h2>
-        <p className="text-muted-foreground">
-          Describe the challenge, your contribution and the observed outcome. Include genuine screenshots and explain the limits of any measurements.
-        </p>
-      </section>
+      {[
+        ["01. The brief", "Who needed the website? Describe the problem they faced and what a better experience would let them do."],
+        ["02. The work", "Describe the part you played. Pair a screenshot with the design decision it illustrates and add useful alternative text."],
+        ["03. The outcome", "Show how you checked the result. Name the pages and devices tested, give the date and explain any remaining limitations."],
+      ].map(([title, text]) => <section key={title}>
+        <h2 className="text-2xl font-semibold mb-4">{title}</h2>
+        <p className="text-muted-foreground">{text}</p>
+      </section>)}
     </div>
   );
 }

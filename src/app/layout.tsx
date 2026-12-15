@@ -35,7 +35,7 @@ export default function RootLayout({
       <body className="min-h-screen flex flex-col">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2 focus:bg-white focus:text-black focus:outline-none focus:ring-2 focus:ring-black"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2 focus:bg-white focus:text-black focus:ring-2 focus:ring-black"
         >
           Skip to main content
         </a>
@@ -43,12 +43,12 @@ export default function RootLayout({
           <nav
             role="navigation"
             aria-label="Main navigation"
-            className="max-w-4xl mx-auto px-6 py-4 flex flex-wrap gap-4 justify-between items-center"
+            className="studio-nav"
           >
-            <Link href="/" className="text-xl font-bold">
+            <Link href="/" className="brand">
               Kairos Forge
             </Link>
-            <div className="flex flex-wrap gap-4">
+            <div className="nav-links">
               <Link href="/about" className="hover:underline">
                 About
               </Link>
@@ -65,7 +65,7 @@ export default function RootLayout({
           </nav>
         </header>
         <main id="main-content" tabIndex={-1} role="main" className="flex-1">
-          <p className="max-w-4xl mx-auto px-6 pt-6 text-sm text-muted-foreground">Example website. Replace the sample agency content with your own verified information.</p>
+          <p className="example-note">Example website. Studio content and contact form are for demonstration.</p>
           {children}
         </main>
         <footer

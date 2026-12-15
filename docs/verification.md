@@ -23,3 +23,9 @@ After the update, a fresh `npm ci`, lint, TypeScript checking, production build 
 Unsupported timing and accessibility guarantees were removed from the sample pages. All routes now identify their agency text as an example. The case-study page explicitly contains no completed client project. Open Graph URLs have no third-party fallback. Typography uses the operating system font stack, with no remote font import.
 
 The final content passed lint, TypeScript checking and production build. Thirty page, size and theme combinations passed the overflow, keyboard skip and example-notice checks. No external browser requests were observed, and no default Open Graph URL was generated. The 320-pixel light homepage capture was visually reviewed.
+
+## Visual design and regression suite
+
+The template uses system typography, a geometric mark and matching light and dark colour palettes across the five pages. The demo form stays disabled until JavaScript is available, so it cannot fall back to a normal page submission. Changing a field clears the previous status.
+
+The browser suite in `tests/browser.cjs` now checks 30 layout and keyboard combinations, 20 axe scans at mobile and desktop widths, a keyboard-only form submission, the no-JavaScript state and the absence of third-party requests. It runs in CI against the compiled application.

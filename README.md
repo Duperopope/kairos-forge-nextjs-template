@@ -30,6 +30,10 @@ The layout includes semantic landmarks, a keyboard skip link and visible focus s
 
 `npm run lhci` requires a built application and Chrome. Reports are saved locally under `.lighthouseci`. Its configured score thresholds are development targets. Repository branch protection and deployment are configured separately by the owner.
 
+## Browser tests
+
+Install Chromium with `npx playwright install chromium` after installing the dependencies. Start the production build on the test port with `npm start -- --hostname 127.0.0.1 --port 3198` and run `npm run test:browser` in another terminal. The suite expects the unconfigured example site. It checks all five routes in light and dark themes, keyboard focus, the local demo with and without JavaScript, and axe accessibility rules. Local screenshots are written under `.verification/`.
+
 ## Distribution
 
 Source code is available in this repository under the included LICENSE. A deployment needs a Node.js host compatible with Next.js, or a separately configured hosting provider. No hosting account, paid service or automatic deployment is included.
