@@ -1,6 +1,10 @@
-const { chromium } = require('playwright');
-const fs = require('node:fs');
-const path = require('node:path');
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const base = process.argv[2] || 'http://127.0.0.1:3198';
 const output = process.argv[3] || path.join(__dirname, '..', '.verification', 'final-review');
 (async () => {

@@ -28,4 +28,4 @@ The final content passed lint, TypeScript checking and production build. Thirty 
 
 The template uses system typography, a geometric mark and matching light and dark colour palettes across the five pages. The demo form stays disabled until JavaScript is available, so it cannot fall back to a normal page submission. Changing a field clears the previous status.
 
-The browser suite in `tests/browser.cjs` now checks 30 layout and keyboard combinations, 20 axe scans at mobile and desktop widths, a keyboard-only form submission, the no-JavaScript state and the absence of third-party requests. It runs in CI against the compiled application.
+The browser suite in `tests/browser.mjs` now checks 30 layout and keyboard combinations, 20 axe scans at mobile and desktop widths, a keyboard-only form submission, the no-JavaScript state and the absence of third-party requests. It runs in CI against the compiled application.

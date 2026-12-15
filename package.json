@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "format": "eslint . --fix",
     "lhci": "lhci autorun",
-    "test:browser": "node tests/browser.cjs"
+    "test:browser": "node tests/browser.mjs"
   },
   "dependencies": {
     "next": "16.5.1",
