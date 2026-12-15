@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import home from "@/content/home.json";
 
 export const metadata: Metadata = {
   title: "Web design and development",
@@ -26,8 +27,8 @@ export default function HomePage() {
       <section className="intro">
         <div>
           <p className="eyebrow">Design &amp; development</p>
-          <h1>Websites built for <em>everyday use.</em></h1>
-          <p className="lead">We design and build websites for small teams, from a first sketch to a working site you can manage.</p>
+          <h1>{home.title} <em>{home.emphasis}</em></h1>
+          <p className="lead">{home.description}</p>
           <div className="actions">
             <Link className="primary" href="/services">Explore services <span aria-hidden="true">→</span></Link>
             <Link className="secondary" href="/contact">Try the contact form</Link>

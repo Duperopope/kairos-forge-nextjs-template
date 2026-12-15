@@ -23,6 +23,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Test first-edit command
+        run: npm run test:demo
+
       - name: TypeScript
         run: npm run typecheck
 
@@ -34,6 +37,16 @@ jobs:
 
       - name: Test keyboard navigation and accessibility
         run: |
+          node node_modules/next/dist/bin/next start -H 127.0.0.1 -p 3198 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 8 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:3198/ -o /dev/null
+          npm run test:browser
+
+      - name: Build and verify the supplied first edit
+        run: |
+          npm run demo
+          npm run build
           node node_modules/next/dist/bin/next start -H 127.0.0.1 -p 3198 &
           server=$!
           trap 'kill "$server"' EXIT

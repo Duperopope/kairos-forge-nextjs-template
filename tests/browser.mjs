@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const home = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src/content/home.json'), 'utf8'));
 const base = process.argv[2] || 'http://127.0.0.1:3198';
 const output = process.argv[3] || path.join(__dirname, '..', '.verification', 'final-review');
 (async () => {
@@ -25,6 +26,7 @@ const output = process.argv[3] || path.join(__dirname, '..', '.verification', 'f
           const response = await page.goto(base + route);
           if (response.status() !== 200) throw new Error(`HTTP ${response.status()} on ${route}`);
           if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) throw new Error(`Overflow on ${route} at ${width}`);
+          if (route === '/' && ((await page.locator('h1').innerText()) !== home.title + ' ' + home.emphasis || (await page.locator('.lead').innerText()) !== home.description)) throw new Error('Homepage does not match src/content/home.json');
           if (await page.locator('h1').count() !== 1) throw new Error(`Expected one h1 on ${route}`);
           await page.getByText('Example website.', { exact: false }).waitFor();
           if (await page.locator('meta[property="og:url"]').count()) throw new Error('Unexpected default Open Graph URL');

@@ -1,0 +1,14 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+const root=new URL('../',import.meta.url);
+const target=new URL('src/content/home.json',root);
+const read=async relative=>JSON.parse(await readFile(new URL(relative,root),'utf8'));
+const original=await read('examples/original-home.json');
+const example=await read('examples/first-home.json');
+const current=await read('src/content/home.json');
+const same=(a,b)=>Object.keys(a).length===Object.keys(b).length&&Object.keys(b).every(key=>a[key]===b[key]);
+if(process.argv.slice(2).some(arg=>arg!=='--reset'))throw Error('Use npm run demo or npm run demo:reset.');
+if(!same(current,original)&&!same(current,example))throw Error('Your homepage has custom content. Nothing changed. Back up src/content/home.json before replacing it manually with an examples/*.json file.');
+const next=process.argv.includes('--reset')?original:example;
+await writeFile(target,JSON.stringify(next,null,2)+'\n');
+console.log(`Updated ${fileURLToPath(target)}\nExpected heading: ${next.title} ${next.emphasis}\nRun npm run dev and open http://localhost:3000 (or refresh your running development server).\nA production build must be rebuilt with npm run build.`);

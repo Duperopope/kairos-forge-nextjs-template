@@ -1,6 +1,6 @@
 {
   "name": "kairos-forge-boilerplate",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -10,7 +10,10 @@
     "typecheck": "tsc --noEmit",
     "format": "eslint . --fix",
     "lhci": "lhci autorun",
-    "test:browser": "node tests/browser.mjs"
+    "test:browser": "node tests/browser.mjs",
+    "demo": "node tools/demo.mjs",
+    "demo:reset": "node tools/demo.mjs --reset",
+    "test:demo": "node tests/demo-command.mjs"
   },
   "dependencies": {
     "next": "16.5.1",
