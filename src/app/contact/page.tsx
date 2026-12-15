@@ -13,10 +13,7 @@ export default function ContactPage() {
       <h1 className="text-4xl font-bold mb-8">Contact Us</h1>
 
       <p className="text-lg text-muted-foreground mb-8">
-        Ready to start your project? Fill out the form below or email us at{" "}
-        <a href="mailto:contact@kairosforge.com" className="underline">
-          contact@kairosforge.com
-        </a>
+        This sample form demonstrates the contact layout. Configure your own contact service and address before publishing a client website.
       </p>
 
       <ContactForm />

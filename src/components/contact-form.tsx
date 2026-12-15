@@ -10,20 +10,10 @@ export default function ContactForm() {
     setSubmitted(true);
   }
 
-  if (submitted) {
-    return (
-      <div>
-        <h1 className="text-4xl font-bold mb-4">Demo completed</h1>
-        <p className="text-muted-foreground">
-          No message was sent. This template needs a configured contact service before it can receive enquiries.
-        </p>
-      </div>
-    );
-  }
-
   return (
     <form onSubmit={handleSubmit} className="max-w-xl space-y-6">
       <p role="note">Demo form. No message is sent or stored.</p>
+      <p role="status">{submitted ? "Demo completed. No message was sent. Configure a contact service before receiving enquiries." : ""}</p>
       <div>
         <label htmlFor="name" className="block text-sm font-medium mb-2">
           Name
@@ -32,6 +22,7 @@ export default function ContactForm() {
           type="text"
           id="name"
           name="name"
+          autoComplete="name"
           required
           className="w-full px-4 py-2 border rounded-lg bg-background"
         />
@@ -45,6 +36,7 @@ export default function ContactForm() {
           type="email"
           id="email"
           name="email"
+          autoComplete="email"
           required
           className="w-full px-4 py-2 border rounded-lg bg-background"
         />

@@ -71,7 +71,7 @@ export default function RootLayout({
             </div>
           </nav>
         </header>
-        <main id="main-content" role="main" className="flex-1">
+        <main id="main-content" tabIndex={-1} role="main" className="flex-1">
           {children}
         </main>
         <footer
