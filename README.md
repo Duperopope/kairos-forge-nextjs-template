@@ -33,3 +33,5 @@ The layout includes semantic landmarks, a keyboard skip link and visible focus s
 ## Distribution
 
 Source code is available in this repository under the included LICENSE. A deployment needs a Node.js host compatible with Next.js, or a separately configured hosting provider. No hosting account, paid service or automatic deployment is included.
+
+Typography uses the operating system font stack and requires no font download during build or page loading. Open Graph URLs are included only when `NEXT_PUBLIC_SITE_URL` is configured. The shared example notice identifies the sample agency content on every page.

@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Modern Websites. Built Right.",
+  title: "A Starting Point for Your Website.",
   description:
     "Kairos Forge is a web agency specializing in fast, accessible, SEO-optimized websites. We turn your goals into concrete results.",
 };
@@ -12,7 +12,7 @@ export default function HomePage() {
     <div className="max-w-4xl mx-auto px-6 py-12">
       <section className="py-16 text-center">
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
-          Modern Websites. Built Right.
+          A Starting Point for Your Website.
         </h1>
         <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
           Web agency specializing in fast, accessible, SEO-optimized websites. We turn
@@ -27,18 +27,18 @@ export default function HomePage() {
       </section>
 
       <section className="py-12 border-t">
-        <h2 className="text-2xl font-semibold text-center mb-8">Why Choose Us</h2>
+        <h2 className="text-2xl font-semibold text-center mb-8">Example Priorities</h2>
         <div className="grid md:grid-cols-3 gap-8">
           <div className="text-center">
             <h3 className="text-lg font-medium mb-2">Performance</h3>
             <p className="text-muted-foreground">
-              Sites that load in under one second. We optimize every kilobyte.
+              Measure loading performance on your finished pages and optimize the assets that matter.
             </p>
           </div>
           <div className="text-center">
             <h3 className="text-lg font-medium mb-2">Accessibility</h3>
             <p className="text-muted-foreground">
-              WCAG 2.2 Level AA compliance. Every user, every device, no exceptions.
+              Semantic structure, keyboard navigation and readable contrast provide a starting point for accessibility testing.
             </p>
           </div>
           <div className="text-center">
@@ -75,7 +75,7 @@ export default function HomePage() {
           <li className="mb-4">
             <span className="font-medium">4. QA</span>
             <p className="text-muted-foreground">
-              We test every detail to ensure quality and consistency.
+              Test the agreed user journeys and record the results before launch.
             </p>
           </li>
           <li className="mb-4">
@@ -86,7 +86,7 @@ export default function HomePage() {
           </li>
         </ol>
         <p className="text-center text-muted-foreground mt-6">
-          4-6 weeks for a complete marketing website.
+          This process is an example. Agree the scope and schedule for each project.
         </p>
       </section>
 

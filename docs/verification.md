@@ -17,3 +17,9 @@ Next.js and eslint-config-next were updated to 16.5.1, React and React DOM to 19
 Official release references are https://github.com/vercel/next.js/releases/tag/v16.5.1 and https://github.com/GoogleChrome/lighthouse-ci/releases/tag/v0.17.0.
 
 After the update, a fresh `npm ci`, lint, TypeScript checking, production build and the 30 browser combinations passed again. Keyboard skip links and form completion still passed. All three Lighthouse runs passed the unchanged assertions. Reports and audit JSON files remain local. Workflow branches, Node version source and npm commands were rechecked.
+
+## Sample content and independent font loading
+
+Unsupported timing and accessibility guarantees were removed from the sample pages. All routes now identify their agency text as an example. The case-study page explicitly contains no completed client project. Open Graph URLs have no third-party fallback. Typography uses the operating system font stack, with no remote font import.
+
+The final content passed lint, TypeScript checking and production build. Thirty page, size and theme combinations passed the overflow, keyboard skip and example-notice checks. No external browser requests were observed, and no default Open Graph URL was generated. The 320-pixel light homepage capture was visually reviewed.

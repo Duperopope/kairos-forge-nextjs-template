@@ -9,13 +9,13 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <div className="max-w-4xl mx-auto px-6 py-12">
-      <h1 className="text-4xl font-bold mb-8">Our Services</h1>
+      <h1 className="text-4xl font-bold mb-8">Example Services</h1>
 
       <section className="mb-12">
         <h2 className="text-2xl font-semibold mb-4">Custom Website Development</h2>
         <p className="text-muted-foreground">
           We build bespoke websites from the ground up, tailored to your specific needs and goals.
-          Every line of code is written with performance, accessibility, and SEO in mind.
+          Define performance, accessibility and search requirements for each project.
         </p>
       </section>
 
@@ -31,7 +31,7 @@ export default function ServicesPage() {
         <h2 className="text-2xl font-semibold mb-4">Performance & Accessibility Audit</h2>
         <p className="text-muted-foreground">
           Comprehensive analysis of your website&apos;s Core Web Vitals, Lighthouse scores,
-          and WCAG compliance. Get a detailed report with actionable recommendations.
+          and accessibility findings. Agree the review scope and provide a report with actionable recommendations.
         </p>
       </section>
 
