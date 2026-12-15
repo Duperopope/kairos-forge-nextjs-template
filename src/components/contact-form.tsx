@@ -13,9 +13,9 @@ export default function ContactForm() {
   if (submitted) {
     return (
       <div>
-        <h1 className="text-4xl font-bold mb-4">Thank you!</h1>
+        <h1 className="text-4xl font-bold mb-4">Demo completed</h1>
         <p className="text-muted-foreground">
-          This is a v1 mock. In production, we would integrate with a real form backend.
+          No message was sent. This template needs a configured contact service before it can receive enquiries.
         </p>
       </div>
     );
@@ -23,6 +23,7 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="max-w-xl space-y-6">
+      <p role="note">Demo form. No message is sent or stored.</p>
       <div>
         <label htmlFor="name" className="block text-sm font-medium mb-2">
           Name
@@ -66,7 +67,7 @@ export default function ContactForm() {
         type="submit"
         className="bg-foreground text-background px-6 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-colors"
       >
-        Send Message
+        Try the demo
       </button>
     </form>
   );

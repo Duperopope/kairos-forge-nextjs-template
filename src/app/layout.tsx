@@ -50,12 +50,12 @@ export default function RootLayout({
           <nav
             role="navigation"
             aria-label="Main navigation"
-            className="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center"
+            className="max-w-4xl mx-auto px-6 py-4 flex flex-wrap gap-4 justify-between items-center"
           >
             <Link href="/" className="text-xl font-bold">
               Kairos Forge
             </Link>
-            <div className="flex gap-6">
+            <div className="flex flex-wrap gap-4">
               <Link href="/about" className="hover:underline">
                 About
               </Link>
