@@ -1,6 +1,6 @@
 # Kairos Forge Next.js template
 
-Reusable starting point for a client website, using Next.js 16.2.4, React 19, TypeScript and Tailwind CSS 4.
+Reusable starting point for a client website, using Next.js 16.5.1, React 19.3.1, TypeScript and Tailwind CSS 4.
 
 ## Run locally
 

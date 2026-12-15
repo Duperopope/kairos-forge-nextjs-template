@@ -9,3 +9,11 @@ The contact demonstration was completed entirely by keyboard. Its status appeare
 The template still contains sample agency copy. Replace it with verified project content before publication. Contact delivery is deliberately unconfigured. No screen-reader software, production hosting account, paid service or external contact destination was used in this verification. This is a source template, and these checks do not certify WCAG compliance or validate a client deployment.
 
 Three desktop Lighthouse runs on the extracted production homepage passed the existing thresholds. Each returned 100 for performance, accessibility, best practices and SEO. Reports were written locally without upload.
+
+## Dependency update for 0.1.1
+
+Next.js and eslint-config-next were updated to 16.5.1, React and React DOM to 19.3.1, and Lighthouse CI to 0.17.0. Published versions were checked against npm and the official Next.js and Lighthouse CI release pages. The lockfile was refreshed within the existing dependency ranges. Both production-only and full npm audits report zero known vulnerabilities on 15 December 2026. These audit results are time-dependent.
+
+Official release references are https://github.com/vercel/next.js/releases/tag/v16.5.1 and https://github.com/GoogleChrome/lighthouse-ci/releases/tag/v0.17.0.
+
+After the update, a fresh `npm ci`, lint, TypeScript checking, production build and the 30 browser combinations passed again. Keyboard skip links and form completion still passed. All three Lighthouse runs passed the unchanged assertions. Reports and audit JSON files remain local. Workflow branches, Node version source and npm commands were rechecked.
